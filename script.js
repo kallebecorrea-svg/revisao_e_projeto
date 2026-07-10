@@ -24,7 +24,8 @@ function adicionarTarefa() {
 
     // validar tarefa VAZIA
     if (novaTarefa == null || novaTarefa == '') {
-        mostrar("Tarefa invalida! Nada foi adicionadio!")
+        mostrar("Por favor ")
+        return;
     };
 
     totalTarefas = totalTarefas + 1;
@@ -54,3 +55,18 @@ function contarTarefas() {
     };
     mostrar("Você tem " + totalTarefas + ' tarefa(as) ' + barra)
 };
+
+// saida 
+document.getElementById('bntSair').onclick = sair
+
+function sair(){
+    executando = false
+    
+    mostrar(
+        'Encerrando o programa. Até mais!\n'+
+        'Programa Finalizado\n'+
+        'Total de tarefas criadas: ' + totalTarefas
+    )
+    console.log("Programa finalizado!")
+    console.log("Tarefas criadas: " + totalTarefas)
+}
